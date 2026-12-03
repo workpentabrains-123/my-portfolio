@@ -91,7 +91,7 @@
   color: var(--muted);
   text-decoration: none;
   font-family: var(--mono);
-  font-size: 0.82rem;
+  font-size: 0.9rem;
   letter-spacing: 0.5px;
   transition: color 0.25s;
 }
@@ -125,7 +125,7 @@ section {
 .eyebrow {
   font-family: var(--mono);
   color: var(--cyan);
-  font-size: 0.85rem;
+  font-size: 0.9rem;
   letter-spacing: 2px;
   text-transform: uppercase;
   margin-bottom: 22px;
@@ -208,7 +208,7 @@ h1 .grad {
 .term-title {
   margin-left: 8px;
   font-family: var(--mono);
-  font-size: 0.75rem;
+  font-size: 0.85rem;
   color: var(--muted);
 }
 .term-body {
@@ -245,7 +245,7 @@ h1 .grad {
 }
 .btn {
   font-family: var(--mono);
-  font-size: 0.85rem;
+  font-size: 0.9rem;
   padding: 13px 26px;
   border-radius: 6px;
   text-decoration: none;
@@ -319,7 +319,7 @@ h1 .grad {
 .sec-eyebrow {
   font-family: var(--mono);
   color: var(--violet);
-  font-size: 0.8rem;
+  font-size: 0.9rem;
   letter-spacing: 2px;
   text-transform: uppercase;
   margin-bottom: 14px;
@@ -367,7 +367,7 @@ h2 {
   margin-bottom: 4px;
 }
 .skill-group-head p {
-  font-size: 0.88rem;
+  font-size: 0.95rem;
   color: var(--muted);
 }
 .skill-pills {
@@ -377,7 +377,7 @@ h2 {
 }
 .skill-pill {
   font-family: var(--mono);
-  font-size: 0.82rem;
+  font-size: 0.9rem;
   font-weight: 500;
   color: var(--cyan);
   background: rgba(3, 105, 161, 0.08);
@@ -452,7 +452,7 @@ h2 {
 }
 .project-tag {
   font-family: var(--mono);
-  font-size: 0.7rem;
+  font-size: 0.8rem;
   color: var(--cyan);
   border: 1px solid rgba(2, 132, 199, 0.35);
   padding: 5px 12px;
@@ -520,7 +520,7 @@ footer {
   padding: 40px 6% 60px;
   color: var(--muted);
   font-family: var(--mono);
-  font-size: 0.78rem;
+  font-size: 0.85rem;
   position: relative;
   z-index: 1;
 }

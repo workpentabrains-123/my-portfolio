@@ -26,6 +26,7 @@ body {
   background: var(--bg);
   color: var(--text);
   font-family: var(--body);
+  font-size: 17px;
   overflow-x: hidden;
   line-height: 1.6;
 }
@@ -50,9 +51,9 @@ body {
   --violet: #6d28d9;
   --text: #0f172a;
   --muted: #475569;
-  --mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
-  --disp: "Sora", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  --body: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --mono: "Microsoft JhengHei", sans-serif;
+  --disp: "Microsoft JhengHei", sans-serif;
+  --body: "Microsoft JhengHei", sans-serif;
 }
 
 * {

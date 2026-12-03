@@ -4,11 +4,11 @@ import { useEffect, useRef } from "react";
 // prompt: shown before the text (e.g. "$ "), dim: styled muted, cursor: shows blinking cursor instead of text
 const TERMINAL_LINES = [
   { prompt: "", text: "who am i" },
-  { prompt: "", text: "suseendhar — full-stack developer in training", dim: true },
+  { prompt: "", text: "suseendhar — full-stack developer", dim: true },
   { prompt: "", text: "what i'm doing" },
   {
     prompt: "",
-    text: "building SATS · testing codes . shipping daily .  ",
+    text: "building full-stack apps · SATS · shipping daily",
     dim: true,
   },
   // { prompt: "", text: "_", cursor: true },
@@ -65,7 +65,7 @@ function Hero() {
 
   return (
     <section className="hero">
-      <div className="eyebrow">Currently testing codes</div>
+      <div className="eyebrow">Full-Stack Developer</div>
 
       <h1>
         Suseendhar builds <span className="grad">full-stack</span>
@@ -74,9 +74,9 @@ function Hero() {
       </h1>
 
       <p className="hero-sub">
-        Frontend developer in training, working through the full stack one
-        layer at a time — React on the surface, APIs underneath, MongoDB at
-        the bottom. Right now, live in production on the SATS project.
+        Full-stack developer building end-to-end web applications — React on
+        the frontend, Node.js &amp; Express APIs underneath, and MongoDB at the
+        data layer. Currently live in production on the SATS project.
       </p>
 
       <div className="terminal">

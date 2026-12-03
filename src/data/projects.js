@@ -11,7 +11,7 @@ const projects = [
     title: "Personal Portfolio",
     tag: "React · Vite",
     description:
-      "A responsive React portfolio showcasing skills, projects, and the learning journey through the full stack — the site you're looking at now.",
+      "A responsive React portfolio showcasing my full-stack skills and production projects — the site you're looking at now.",
     // repos: ["portfolio"],
     //  link:"https://my-portfolio-ly8n.vercel.app/",
   },

@@ -1,28 +1,31 @@
-import skills from "../data/skills";
-
-const STATUS_LABEL = {
-  done: "Done",
-  active: "done",
-  upcoming: "Next up",
-};
+import skillGroups from "../data/skills";
 
 function Skills() {
   return (
     <section id="skills">
       <div className="sec-head reveal">
-        <div className="sec-eyebrow">Toolkit</div>
-        <h2>What's actually in use</h2>
+        <div className="sec-eyebrow">Tech Stack</div>
+        <h2>Tools &amp; Technologies</h2>
         <p className="sec-desc">
-          Tracked honestly — done means built with it, not just read about
-          it.
+          Core technologies I use to design, build, and ship full-stack
+          applications.
         </p>
       </div>
 
       <div className="skills-grid reveal">
-        {skills.map((skill) => (
-          <div key={skill.name} className={`skill-card status-${skill.status}`}>
-            <h3>{skill.name}</h3>
-            <span className="skill-status">{STATUS_LABEL[skill.status]}</span>
+        {skillGroups.map((group) => (
+          <div key={group.category} className="skill-group-card">
+            <div className="skill-group-head">
+              <h3>{group.category}</h3>
+              <p>{group.subtitle}</p>
+            </div>
+            <div className="skill-pills">
+              {group.items.map((item) => (
+                <span key={item} className="skill-pill">
+                  {item}
+                </span>
+              ))}
+            </div>
           </div>
         ))}
       </div>

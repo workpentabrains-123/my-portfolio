@@ -4,12 +4,14 @@ function Contact() {
       <div className="contact-panel reveal">
         <h2>Let's build something</h2>
         <p>
-          Open to conversations about frontend work, API design, or just
-          talking through the next step on the path.
+          Open to full-stack developer roles, freelance projects, or
+          conversations about web and API architecture.
         </p>
 
         <div className="contact-links">
-          <a href="mail to:tsuseendhar@gmail.com" className="btn btn-ghost">
+          <a href="mailto:tsuseendhar@gmail.com" 
+          className="btn btn-ghost"
+          >
             Email me
           </a>
           <a

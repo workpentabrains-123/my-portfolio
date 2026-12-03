@@ -48,7 +48,7 @@ function NetworkBackground() {
           const dy = a.y - b.y;
           const dist = Math.sqrt(dx * dx + dy * dy);
           if (dist < 140) {
-            ctx.strokeStyle = `rgba(0,240,255,${0.14 * (1 - dist / 140)})`;
+            ctx.strokeStyle = `rgba(3,105,161,${0.2 * (1 - dist / 140)})`;
             ctx.lineWidth = 1;
             ctx.beginPath();
             ctx.moveTo(a.x, a.y);
@@ -60,7 +60,7 @@ function NetworkBackground() {
       for (const p of particles) {
         ctx.beginPath();
         ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-        ctx.fillStyle = "rgba(0,240,255,0.65)";
+        ctx.fillStyle = "rgba(3,105,161,0.5)";
         ctx.fill();
       }
       if (!reduceMotion) frameId = requestAnimationFrame(draw);

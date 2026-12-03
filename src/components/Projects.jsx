@@ -7,8 +7,8 @@ function Projects() {
         <div className="sec-eyebrow">Active work</div>
         <h2>Projects</h2>
         <p className="sec-desc">
-          Real repos, real requests — the exact stack I'm learning, applied
-          for real.
+          Production applications and full-stack systems built and shipped end
+          to end.
         </p>
       </div>
 

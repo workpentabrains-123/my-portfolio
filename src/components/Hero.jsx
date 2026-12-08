@@ -8,7 +8,7 @@ const TERMINAL_LINES = [
   { prompt: "", text: "what i'm doing" },
   {
     prompt: "",
-    text: "building full-stack apps · SATS · shipping daily",
+    text: "manual tester at Riveroft — AI-powered PIM app",
     dim: true,
   },
   // { prompt: "", text: "_", cursor: true },
